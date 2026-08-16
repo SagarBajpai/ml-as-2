@@ -61,10 +61,8 @@ selection.
 
 ## c. GitHub Repository Link
 
-**TODO - paste your repository URL here after pushing**, for example:
-
 ```
-https://github.com/<your-username>/dry-bean-classifier
+https://github.com/SagarBajpai/ml-as-2
 ```
 
 The repository contains the complete source code, `requirements.txt`, this

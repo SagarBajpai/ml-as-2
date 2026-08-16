@@ -52,7 +52,7 @@ SCREENSHOT_CANDIDATES = [
 # ---------------------------------------------------------------------------
 STUDENT_NAME = "[Your Name]"
 STUDENT_ID = "[Your BITS ID]"
-GITHUB_REPO_URL = "https://github.com/<your-username>/dry-bean-classifier"
+GITHUB_REPO_URL = "https://github.com/SagarBajpai/ml-as-2"
 STREAMLIT_APP_URL = "https://<your-app>.streamlit.app"
 
 # ---------------------------------------------------------------------------
