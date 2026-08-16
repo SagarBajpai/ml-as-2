@@ -1,0 +1,16 @@
+# Runtime + training dependencies for the Dry Bean Classifier.
+# All packages are pinned with lower bounds only, so the app installs cleanly
+# on Streamlit Community Cloud and stays forward-compatible.
+
+streamlit>=1.35
+scikit-learn>=1.4
+numpy>=1.24
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+openpyxl>=3.1
+
+# Optional: only needed to regenerate the submission PDF locally
+# (python -m src.make_submission_pdf)
+reportlab>=4.0

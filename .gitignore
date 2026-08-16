@@ -1,1 +1,27 @@
-.venv
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Large downloaded archives (raw source kept in data/DryBeanDataset)
+data/*.zip
+
+# Temporary / local scratch files
+scratch_*.py
+*_out.txt
+verif.txt
